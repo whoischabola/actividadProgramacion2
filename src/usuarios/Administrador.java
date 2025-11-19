@@ -1,6 +1,6 @@
-package Usuarios;
+package usuarios;
 
-import Articulos.Articulo;
+import articulos.Articulo;
 
 // Creamos la clase Administrador que hereda atributos de la clase Usuario y a su vez creamos atributos propios de su clase
 public class Administrador extends Usuario {

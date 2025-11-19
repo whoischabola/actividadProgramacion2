@@ -1,6 +1,6 @@
-package Usuarios;
+package usuarios;
 // Importamos metodos de la clase Articulo para realizar formulas posteriormente
-import Articulos.Articulo;
+import articulos.Articulo;
 // Creamos la clase Cliente que hereda atributos de Usuario y tambien creamos atributos correspondientes a su clase
 public class Cliente extends Usuario {
     private Articulo articulo;

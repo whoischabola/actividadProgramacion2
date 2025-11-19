@@ -1,4 +1,4 @@
-package Articulos;
+package articulos;
 // Creamos la clase album de musica quien hereda los atributos de la clase Articulo y en adición atributos propios de su clase.
 public class AlbumMusica extends Articulo {
     private String autor;

@@ -1,6 +1,6 @@
-import Articulos.*;
-import Usuarios.Administrador;
-import Usuarios.Cliente;
+import articulos.*;
+import usuarios.Administrador;
+import usuarios.Cliente;
 
 //
 void main() {

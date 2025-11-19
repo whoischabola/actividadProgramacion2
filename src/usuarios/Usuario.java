@@ -1,4 +1,4 @@
-package Usuarios;
+package usuarios;
 // Creamos la clase usuario y sus correspondientes atributos
 public class Usuario {
     private String nombreUsuario;

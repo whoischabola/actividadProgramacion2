@@ -1,4 +1,4 @@
-package Articulos;
+package articulos;
 // Creamos la clase Pelicula que hereda los atributos de articulo y tambien creamos unos atributos especificos para esta clase
 public class Pelicula extends Articulo {
     private String director;

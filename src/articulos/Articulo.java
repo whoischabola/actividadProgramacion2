@@ -1,4 +1,4 @@
-package Articulos; // Se crea un paquete de articulos y dentro añadimos
+package articulos; // Se crea un paquete de articulos y dentro añadimos
 // las siguientes clases: articulo, libro, pelicula, album de musica y videojuego.
 
 public class Articulo { // La clase articulo y sus corresppndientes atributos

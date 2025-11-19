@@ -1,4 +1,4 @@
-package Articulos;
+package articulos;
 // Creamos la clase Libro que hereda los atributos de la clase Articulo y aparte se creana tributos propios de su clase
 public class Libro extends Articulo {
     private String autor;
