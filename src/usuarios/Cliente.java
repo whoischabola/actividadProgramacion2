@@ -17,8 +17,13 @@ public class Cliente extends Usuario {
         this.numSocio = numSocio;
     }
 
+    public Cliente() {
+    }
+
     public Cliente(String nombreUsuario, String contrasenya, int id, int anyoNacimiento) {
         super(nombreUsuario, contrasenya, id, anyoNacimiento);
+
+
     }
 
     public Articulo getArticulo() {

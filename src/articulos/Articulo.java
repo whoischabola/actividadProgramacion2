@@ -10,6 +10,8 @@ public class Articulo { // La clase articulo y sus corresppndientes atributos
         this.titulo = titulo;
         this.anyoLanzamiento = anyoLanzamiento;
         this.precioPorDia = precioPorDia;
+
+
     }
 // Getters y setters
     public String getTitulo() {

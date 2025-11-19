@@ -18,8 +18,13 @@ public class Videojuego extends Articulo{
         this.pegi = pegi;
     }
 
+    public Videojuego() {
+    }
+
     public Videojuego(String titulo, int anyoLanzamiento, double precioPorDia) {
         super(titulo, anyoLanzamiento, precioPorDia);
+
+
     }
 // Getters y setters
     public String getDirector() {

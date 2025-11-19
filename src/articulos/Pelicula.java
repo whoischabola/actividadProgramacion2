@@ -16,8 +16,13 @@ public class Pelicula extends Articulo {
         this.duracion = duracion;
     }
 
+    public Pelicula() {
+    }
+
     public Pelicula(String titulo, int anyoLanzamiento, double precioPorDia) {
         super(titulo, anyoLanzamiento, precioPorDia);
+
+
     }
 // Getters y setters
     public String getDirector() {
@@ -46,7 +51,7 @@ public class Pelicula extends Articulo {
         }
         // Metodo que devuelve la duración de la película en segundos
     public int getDuracionSegundos() {
-        return this.duracion % 60;
+        return this.duracion * 3600;
     }
 
    // toString

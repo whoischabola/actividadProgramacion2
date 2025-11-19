@@ -18,8 +18,13 @@ public class AlbumMusica extends Articulo {
         this.single = single;
     }
 
+    public AlbumMusica() {
+    }
+
     public AlbumMusica(String titulo, int anyoLanzamiento, double precioPorDia) {
         super(titulo, anyoLanzamiento, precioPorDia);
+
+
     }
 // Getters y setters
     public String getAutor() {

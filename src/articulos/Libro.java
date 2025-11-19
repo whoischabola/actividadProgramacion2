@@ -20,8 +20,13 @@ public class Libro extends Articulo {
         this.genero = genero;
     }
 
+    public Libro() {
+    }
+
     public Libro(String titulo, int anyoLanzamiento, double precioPorDia) {
         super(titulo, anyoLanzamiento, precioPorDia);
+
+
     }
 // Creamos un constructor completo aparte pero en el atributo de numero de paginas declaramos su valor en 100
     public Libro(String titulo, int anyoLanzamiento, double precioPorDia, String autor) {

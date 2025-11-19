@@ -17,8 +17,13 @@ public class Administrador extends Usuario {
         this.rol = rol;
     }
 
+    public Administrador() {
+    }
+
     public Administrador(String nombreUsuario, String contrasenya, int id, int anyoNacimiento) {
         super(nombreUsuario, contrasenya, id, anyoNacimiento);
+
+
     }
 // Getters y setters
     public rol getRol() {
